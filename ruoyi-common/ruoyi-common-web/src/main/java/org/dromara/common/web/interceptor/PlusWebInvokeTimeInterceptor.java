@@ -56,16 +56,16 @@ public class PlusWebInvokeTimeInterceptor implements HandlerInterceptor {
                     jsonParam = sanitizeJsonParam(jsonParam);
                 }
             }
-            log.info("[PLUS]开始请求 => URL[{}],参数类型[json],参数:[{}]", url, limit(jsonParam));
+            log.info("开始请求 => URL[{}],参数类型[json],参数:[{}]", url, limit(jsonParam));
         } else {
             Map<String, String[]> parameterMap = request.getParameterMap();
             if (MapUtil.isNotEmpty(parameterMap)) {
                 Map<String, String[]> map = new LinkedHashMap<>(parameterMap);
                 MapUtil.removeAny(map, SystemConstants.EXCLUDE_PROPERTIES);
                 String parameters = JsonUtils.toJsonString(map);
-                log.info("[PLUS]开始请求 => URL[{}],参数类型[param],参数:[{}]", url, limit(parameters));
+                log.info("开始请求 => URL[{}],参数类型[param],参数:[{}]", url, limit(parameters));
             } else {
-                log.info("[PLUS]开始请求 => URL[{}],无参数", url);
+                log.info("开始请求 => URL[{}],无参数", url);
             }
         }
 
@@ -89,7 +89,7 @@ public class PlusWebInvokeTimeInterceptor implements HandlerInterceptor {
             JsonUtils.removeFields(rootNode, SystemConstants.EXCLUDE_PROPERTIES);
             return rootNode.toString();
         } catch (Exception e) {
-            log.debug("[PLUS]请求参数 JSON 解析失败，跳过结构化脱敏: {}", e.getMessage());
+            log.debug("请求参数 JSON 解析失败，跳过结构化脱敏: {}", e.getMessage());
             return jsonParam;
         }
     }
@@ -118,7 +118,7 @@ public class PlusWebInvokeTimeInterceptor implements HandlerInterceptor {
         StopWatch stopWatch = KEY_CACHE.get();
         if (ObjectUtil.isNotNull(stopWatch)) {
             stopWatch.stop();
-            log.info("[PLUS]结束请求 => URL[{}],耗时:[{}]毫秒", request.getMethod() + " " + request.getRequestURI(), stopWatch.getDuration().toMillis());
+            log.info("结束请求 => URL[{}],耗时:[{}]毫秒", request.getMethod() + " " + request.getRequestURI(), stopWatch.getDuration().toMillis());
             KEY_CACHE.remove();
         }
     }
