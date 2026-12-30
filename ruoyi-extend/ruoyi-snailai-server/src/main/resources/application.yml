@@ -5,7 +5,7 @@ server:
 
 spring:
   application:
-    name: ruoyi-snailai-server
+    name: base-snailai-server
   profiles:
     active: @profiles.active@
   servlet:
@@ -84,4 +84,4 @@ management:
     health:
       show-details: ALWAYS
     logfile:
-      external-file: ./logs/ruoyi-snailai-server/console.log
+      external-file: ./logs/base-snailai.log

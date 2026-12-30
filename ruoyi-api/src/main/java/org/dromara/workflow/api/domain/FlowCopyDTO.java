@@ -7,8 +7,5 @@ package org.dromara.workflow.api.domain;
  * @param nickName 抄送用户昵称
  * @author may
  */
-public record FlowCopyDTO(
-    Long userId,
-    String nickName
-) {
+public record FlowCopyDTO(Long userId, String nickName) {
 }

@@ -46,7 +46,7 @@ user:
 # Spring配置
 spring:
   application:
-    name: RuoYi-Vue-Plus
+    name: base_plateform
   threads:
     # 开启虚拟线程 仅jdk21可用
     virtual:
@@ -114,7 +114,6 @@ security:
     - /api/snail/chat/**
 
 # MyBatisPlus配置
-# https://baomidou.com/config/
 mybatis-plus:
   # 自定义配置 是否全局开启逻辑删除 关闭后 所有逻辑删除功能将失效
   enableLogicDelete: true
@@ -164,7 +163,7 @@ springdoc:
     enabled: true
   info:
     # 标题
-    title: '标题：RuoYi-Vue-Plus后台管理系统_接口文档'
+    title: '标题：base_plateform后台管理系统_接口文档'
     # 描述
     description: '描述：用于管理集团旗下公司的人员信息,具体包括XXX,XXX模块...'
     # 版本

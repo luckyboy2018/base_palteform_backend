@@ -7,8 +7,5 @@ package org.dromara.workflow.api.domain;
  * @param taskId            首个任务 ID
  * @author Lion Li
  */
-public record StartProcessReturnDTO(
-    Long processInstanceId,
-    Long taskId
-) {
+public record StartProcessReturnDTO(Long processInstanceId, Long taskId) {
 }
