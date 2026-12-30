@@ -9,7 +9,7 @@ import org.base.common.core.utils.StringUtils;
 /**
  * 自定义xss校验注解实现
  *
- * @author Lion Li
+ * @author ZH
  */
 public class XssValidator implements ConstraintValidator<Xss, String> {
 

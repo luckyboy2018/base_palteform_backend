@@ -3,7 +3,7 @@ package org.base.common.push.constant;
 /**
  * 模块通用消息常量定义。
  *
- * @author Lion Li
+ * @author ZH
  */
 public interface MessageConstants {
 

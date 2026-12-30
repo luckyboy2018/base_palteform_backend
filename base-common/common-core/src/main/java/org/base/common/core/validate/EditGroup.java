@@ -3,7 +3,7 @@ package org.base.common.core.validate;
 /**
  * 校验分组 edit
  *
- * @author Lion Li
+ * @author ZH
  */
 public interface EditGroup {
 }

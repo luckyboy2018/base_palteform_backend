@@ -3,7 +3,7 @@ package org.base.common.liteflow.core;
 /**
  * LiteFlow 失败提示提供者。
  *
- * @author Lion Li
+ * @author ZH
  */
 public interface FailMessageProvider {
 

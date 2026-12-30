@@ -9,7 +9,7 @@ import org.base.common.mybatis.core.domain.BaseEntity;
 /**
  * 参数配置表 sys_config
  *
- * @author Lion Li
+ * @author ZH
  */
 
 @Data

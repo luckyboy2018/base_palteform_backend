@@ -9,7 +9,7 @@ import org.base.common.encrypt.enums.AlgorithmType;
 /**
  * 测试加密字段实体。
  *
- * @author Lion Li
+ * @author ZH
  */
 @Data
 @EqualsAndHashCode(callSuper = true)

@@ -24,7 +24,7 @@ import java.nio.charset.StandardCharsets;
  * 可执行下载其他mqtt服务端搭建
  * 也可使用 mica自带的server搭建 <a href="https://mica-mqtt.dreamlu.net/guide/spring/server.html">...</a>
  *
- * @author Lion Li
+ * @author ZH
  */
 @RequiredArgsConstructor
 @RestController

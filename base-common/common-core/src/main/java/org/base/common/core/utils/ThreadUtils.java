@@ -15,7 +15,7 @@ import java.util.function.Supplier;
 /**
  * 线程工具
  *
- * @author Lion Li
+ * @author ZH
  */
 @NoArgsConstructor(access = AccessLevel.PRIVATE)
 public class ThreadUtils {

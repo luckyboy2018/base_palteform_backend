@@ -10,7 +10,7 @@ import java.util.List;
 /**
  * 统一推送 DTO。
  *
- * @author Lion Li
+ * @author ZH
  */
 @Data
 public class PushDTO implements Serializable {

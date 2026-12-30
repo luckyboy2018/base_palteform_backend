@@ -11,7 +11,7 @@ import java.util.Base64;
 /**
  * Actuator Basic Auth 认证过滤器。
  *
- * @author Lion Li
+ * @author ZH
  */
 public class ActuatorAuthFilter implements Filter {
 

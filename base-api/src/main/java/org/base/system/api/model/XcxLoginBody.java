@@ -8,7 +8,7 @@ import org.base.common.core.domain.model.LoginBody;
 /**
  * 小程序登录请求对象。
  *
- * @author Lion Li
+ * @author ZH
  */
 @Data
 @EqualsAndHashCode(callSuper = true)

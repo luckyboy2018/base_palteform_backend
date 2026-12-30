@@ -6,7 +6,7 @@ import org.dromara.easyes.core.kernel.BaseEsMapper;
 /**
  * Easy-Es 文档 Mapper。
  *
- * @author Lion Li
+ * @author ZH
  */
 public interface DocumentMapper extends BaseEsMapper<Document> {
 }

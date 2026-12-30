@@ -47,7 +47,7 @@ import java.util.concurrent.TimeUnit;
 /**
  * 认证控制器，提供登录、注册、社交绑定和退出能力。
  *
- * @author Lion Li
+ * @author ZH
  */
 @Slf4j
 @SaIgnore

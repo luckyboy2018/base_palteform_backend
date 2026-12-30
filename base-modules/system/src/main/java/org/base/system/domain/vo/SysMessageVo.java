@@ -11,7 +11,7 @@ import java.time.LocalDateTime;
 /**
  * 消息记录视图对象 sys_message
  *
- * @author Lion Li
+ * @author ZH
  */
 @Data
 @AutoMapper(target = SysMessage.class)

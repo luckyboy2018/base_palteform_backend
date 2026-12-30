@@ -3,7 +3,7 @@ package org.base.common.core.constant;
 /**
  * 返回状态码
  *
- * @author Lion Li
+ * @author ZH
  */
 public interface HttpStatus {
     /**

@@ -9,7 +9,7 @@ import org.base.common.mybatis.core.domain.BaseEntity;
 /**
  * 消息记录表 sys_message
  *
- * @author Lion Li
+ * @author ZH
  */
 @Data
 @EqualsAndHashCode(callSuper = true)

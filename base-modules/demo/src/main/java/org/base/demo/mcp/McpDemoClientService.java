@@ -22,7 +22,7 @@ import java.util.function.Function;
  * 如果要用当前项目自己连自己测试，建议启动两个 `ruoyi-admin` 实例：
  * 一个作为 server，一个作为 client，client 指向 server 的地址。
  *
- * @author Lion Li
+ * @author ZH
  */
 @Service
 @RequiredArgsConstructor

@@ -26,7 +26,7 @@ import static org.base.common.push.constant.MessageConstants.MESSAGE_TOPIC;
 /**
  * WebSocket 会话管理器。
  *
- * @author Lion Li
+ * @author ZH
  */
 @Slf4j
 public class WebSocketSessionManager implements PushSessionManager {

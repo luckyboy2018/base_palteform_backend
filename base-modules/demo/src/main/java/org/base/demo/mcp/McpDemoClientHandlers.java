@@ -20,7 +20,7 @@ import java.util.Map;
  * Spring AI 2.0.0-M6 要求 `clients` 不能为空。这里使用 `ruoyi-demo` 作为示例客户端名称，
  * 实际使用时应与 `spring.ai.mcp.client.*.connections` 中的连接名保持一致。
  *
- * @author Lion Li
+ * @author ZH
  */
 @Component
 public class McpDemoClientHandlers {

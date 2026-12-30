@@ -42,7 +42,7 @@ import java.util.zip.ZipOutputStream;
 /**
  * Excel 导出构造器。
  *
- * @author Lion Li
+ * @author ZH
  */
 public final class ExcelBuilder<T> {
 

@@ -10,7 +10,7 @@ import org.base.common.mybatis.core.domain.BaseEntity;
 /**
  * 岗位表 sys_post
  *
- * @author Lion Li
+ * @author ZH
  */
 
 @Data

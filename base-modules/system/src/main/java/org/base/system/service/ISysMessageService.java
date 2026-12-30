@@ -8,7 +8,7 @@ import java.util.List;
 /**
  * 消息记录服务接口
  *
- * @author Lion Li
+ * @author ZH
  */
 public interface ISysMessageService {
 

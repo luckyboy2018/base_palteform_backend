@@ -6,7 +6,7 @@ import org.base.system.api.model.TaskAssigneeBody;
 /**
  * 工作流设计器获取任务执行人
  *
- * @author Lion Li
+ * @author ZH
  */
 public interface TaskAssigneeService {
 

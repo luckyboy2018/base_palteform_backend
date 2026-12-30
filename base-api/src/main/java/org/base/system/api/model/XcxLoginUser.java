@@ -9,7 +9,7 @@ import java.io.Serial;
 /**
  * 小程序登录用户上下文对象。
  *
- * @author Lion Li
+ * @author ZH
  */
 @Data
 @EqualsAndHashCode(callSuper = true)

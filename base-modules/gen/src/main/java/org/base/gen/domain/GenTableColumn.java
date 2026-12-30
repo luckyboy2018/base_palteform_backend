@@ -15,7 +15,7 @@ import org.base.gen.constant.GenConstants;
 /**
  * 代码生成业务字段表 gen_table_column
  *
- * @author Lion Li
+ * @author ZH
  */
 @Data
 @EqualsAndHashCode(callSuper = true)

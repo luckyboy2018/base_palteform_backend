@@ -47,7 +47,7 @@ import java.util.List;
 /**
  * 用户信息
  *
- * @author Lion Li
+ * @author ZH
  */
 @Validated
 @RequiredArgsConstructor

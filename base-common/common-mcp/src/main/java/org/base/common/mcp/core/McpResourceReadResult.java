@@ -7,7 +7,7 @@ import java.util.List;
 /**
  * MCP 资源读取结果。
  *
- * @author Lion Li
+ * @author ZH
  */
 public record McpResourceReadResult(
     String serverName,

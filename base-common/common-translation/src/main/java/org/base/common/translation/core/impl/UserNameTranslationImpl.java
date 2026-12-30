@@ -16,7 +16,7 @@ import java.util.Set;
 /**
  * 用户名翻译实现
  *
- * @author Lion Li
+ * @author ZH
  */
 @AllArgsConstructor
 @TranslationType(type = TransConstant.USER_ID_TO_NAME)

@@ -14,7 +14,7 @@ import java.util.Map;
 /**
  * WebSocket 握手拦截器。
  *
- * @author Lion Li
+ * @author ZH
  */
 public class PlusWebSocketInterceptor implements HandshakeInterceptor {
 

@@ -18,7 +18,7 @@ import java.util.concurrent.ScheduledExecutorService;
 /**
  * WebSocket 消息推送自动装配。
  *
- * @author Lion Li
+ * @author ZH
  */
 @EnableWebSocket
 @AutoConfiguration(after = MessageAutoConfiguration.class)

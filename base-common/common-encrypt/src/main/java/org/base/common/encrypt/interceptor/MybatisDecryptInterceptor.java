@@ -14,7 +14,7 @@ import java.util.Properties;
 /**
  * 出参解密拦截器
  *
- * @author Lion Li
+ * @author ZH
  */
 @Intercepts({
     @Signature(type = ResultSetHandler.class, method = "handleResultSets", args = {Statement.class}),

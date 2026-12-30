@@ -3,7 +3,7 @@ FROM bellsoft/liberica-openjdk-rocky:21.0.13-cds
 # FROM bellsoft/liberica-openjdk-rocky:25.0.5-cds
 # FROM findepi/graalvm:java21-native
 
-LABEL maintainer="Lion Li"
+LABEL maintainer="ZH"
 
 RUN mkdir -p /ruoyi/monitor/logs
 

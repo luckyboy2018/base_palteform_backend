@@ -28,7 +28,7 @@ import java.util.stream.Collectors;
 /**
  * 加密管理类
  *
- * @author Lion Li
+ * @author ZH
  */
 @Slf4j
 public class EncryptorManager {

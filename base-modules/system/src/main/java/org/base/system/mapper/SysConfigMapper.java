@@ -7,7 +7,7 @@ import org.base.system.domain.vo.SysConfigVo;
 /**
  * 参数配置 数据层
  *
- * @author Lion Li
+ * @author ZH
  */
 public interface SysConfigMapper extends BaseMapperPlus<SysConfig, SysConfigVo> {
 

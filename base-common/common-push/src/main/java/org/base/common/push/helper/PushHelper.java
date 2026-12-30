@@ -14,7 +14,7 @@ import java.util.List;
 /**
  * 统一消息推送工具。
  *
- * @author Lion Li
+ * @author ZH
  */
 @NoArgsConstructor(access = AccessLevel.PRIVATE)
 public class PushHelper {

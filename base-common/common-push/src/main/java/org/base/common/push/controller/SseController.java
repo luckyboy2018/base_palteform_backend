@@ -17,7 +17,7 @@ import org.springframework.web.servlet.mvc.method.annotation.SseEmitter;
 /**
  * SSE 控制器
  *
- * @author Lion Li
+ * @author ZH
  */
 @RestController
 @ConditionalOnMessageTransport("sse")

@@ -7,7 +7,7 @@ import org.base.system.domain.vo.SysMessageVo;
 /**
  * 消息记录Mapper接口
  *
- * @author Lion Li
+ * @author ZH
  */
 public interface SysMessageMapper extends BaseMapperPlus<SysMessage, SysMessageVo> {
 }

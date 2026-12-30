@@ -7,7 +7,7 @@ import org.base.common.core.utils.StringUtils;
 /**
  * 用户类型
  *
- * @author Lion Li
+ * @author ZH
  */
 @Getter
 @AllArgsConstructor

@@ -18,7 +18,7 @@ import java.util.Map;
 /**
  * 业务表 gen_table
  *
- * @author Lion Li
+ * @author ZH
  */
 
 @Data

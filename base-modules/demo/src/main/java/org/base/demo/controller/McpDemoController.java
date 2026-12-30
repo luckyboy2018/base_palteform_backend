@@ -27,7 +27,7 @@ import java.util.Map;
  * </ul>
  * 当 `spring.ai.mcp.client.enabled=false` 时，接口会返回提示，不影响应用启动。
  *
- * @author Lion Li
+ * @author ZH
  */
 @RequiredArgsConstructor
 @RestController

@@ -13,7 +13,7 @@ import java.util.concurrent.ScheduledExecutorService;
 /**
  * SSE 消息推送自动装配。
  *
- * @author Lion Li
+ * @author ZH
  */
 @AutoConfiguration(after = MessageAutoConfiguration.class)
 @ConditionalOnMessageTransport("sse")

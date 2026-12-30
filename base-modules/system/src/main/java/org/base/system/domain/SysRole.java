@@ -11,7 +11,7 @@ import org.base.common.mybatis.core.domain.BaseEntity;
 /**
  * 角色表 sys_role
  *
- * @author Lion Li
+ * @author ZH
  */
 
 @Data

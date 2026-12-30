@@ -9,7 +9,7 @@ import java.io.Serializable;
 /**
  * OSS 文件简要信息对象。
  *
- * @author Lion Li
+ * @author ZH
  */
 @Data
 @NoArgsConstructor

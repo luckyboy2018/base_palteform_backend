@@ -5,7 +5,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 /**
  * Snail AI Server 启动程序
  *
- * @author Lion Li
+ * @author ZH
  * @date 2026-05-26
  */
 @SpringBootApplication

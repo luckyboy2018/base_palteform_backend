@@ -11,7 +11,7 @@ import org.springframework.core.Ordered;
 /**
  * 统一消息主题订阅监听器。
  *
- * @author Lion Li
+ * @author ZH
  */
 @Slf4j
 @RequiredArgsConstructor

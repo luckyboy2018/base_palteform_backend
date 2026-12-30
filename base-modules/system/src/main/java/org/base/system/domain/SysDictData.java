@@ -9,7 +9,7 @@ import org.base.common.mybatis.core.domain.BaseEntity;
 /**
  * 字典数据表 sys_dict_data
  *
- * @author Lion Li
+ * @author ZH
  */
 
 @Data

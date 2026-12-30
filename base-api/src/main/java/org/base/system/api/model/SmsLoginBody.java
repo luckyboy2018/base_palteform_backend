@@ -10,7 +10,7 @@ import org.base.common.core.domain.model.LoginBody;
 /**
  * 短信验证码登录请求对象。
  *
- * @author Lion Li
+ * @author ZH
  */
 @Data
 @EqualsAndHashCode(callSuper = true)
