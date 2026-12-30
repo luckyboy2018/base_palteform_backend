@@ -1,0 +1,3 @@
+org.base.common.push.config.MessageAutoConfiguration
+org.base.common.push.config.MessageSseConfiguration
+org.base.common.push.config.MessageWebSocketConfiguration

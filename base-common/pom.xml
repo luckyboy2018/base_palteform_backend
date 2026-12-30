@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <parent>
+        <artifactId>base_plateform</artifactId>
+        <groupId>org.base</groupId>
+        <version>${revision}</version>
+    </parent>
+    <modelVersion>4.0.0</modelVersion>
+    <artifactId>base-common</artifactId>
+    <packaging>pom</packaging>
+
+    <description>
+        common 通用模块
+    </description>
+
+    <modules>
+        <module>common-bom</module>
+        <module>common-social</module>
+        <module>common-core</module>
+        <module>common-doc</module>
+        <module>common-excel</module>
+        <module>common-job</module>
+        <module>common-log</module>
+        <module>common-mail</module>
+        <module>common-mybatis</module>
+        <module>common-oss</module>
+        <module>common-redis</module>
+        <module>common-satoken</module>
+        <module>common-security</module>
+        <module>common-sms</module>
+        <module>common-elasticsearch</module>
+        <module>common-web</module>
+        <module>common-translation</module>
+        <module>common-sensitive</module>
+        <module>common-json</module>
+        <module>common-encrypt</module>
+        <module>common-push</module>
+        <module>common-liteflow</module>
+        <module>common-mqtt</module>
+        <module>common-ai</module>
+        <module>common-mcp</module>
+    </modules>
+
+</project>

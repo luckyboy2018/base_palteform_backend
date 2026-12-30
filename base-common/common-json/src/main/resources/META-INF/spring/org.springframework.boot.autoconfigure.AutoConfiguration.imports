@@ -1,0 +1,2 @@
+org.base.common.json.config.JacksonConfig
+org.base.common.json.config.JsonEnhancementConfig

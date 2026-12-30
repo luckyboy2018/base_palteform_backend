@@ -1,0 +1,5 @@
+org.base.common.redis.config.RedisConfig
+org.base.common.redis.config.CacheConfig
+org.base.common.redis.config.IdempotentConfig
+org.base.common.redis.config.RateLimiterConfig
+org.base.common.redis.config.Lock4jConfig

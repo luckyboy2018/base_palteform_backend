@@ -1,0 +1,2 @@
+org.base.common.security.handler.AllUrlHandler
+org.base.common.security.config.SecurityConfig

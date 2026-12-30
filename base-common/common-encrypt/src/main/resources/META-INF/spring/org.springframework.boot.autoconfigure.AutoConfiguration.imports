@@ -1,0 +1,3 @@
+org.base.common.encrypt.config.EncryptorAutoConfiguration
+org.base.common.encrypt.config.ApiDecryptAutoConfiguration
+

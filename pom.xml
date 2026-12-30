@@ -4,13 +4,12 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>org.dromara</groupId>
-    <artifactId>ruoyi-vue-plus</artifactId>
+    <groupId>org.base</groupId>
+    <artifactId>base_plateform</artifactId>
     <version>${revision}</version>
 
-    <name>RuoYi-Vue-Plus</name>
-    <url>https://gitee.com/dromara/RuoYi-Vue-Plus</url>
-    <description>Dromara RuoYi-Vue-Plus后台管理系统</description>
+    <name>base_plateform</name>
+    <description>base_plateform管理系统</description>
 
     <properties>
         <!-- 项目基础配置 -->
@@ -155,7 +154,6 @@
             </dependency>
 
             <!-- sa-token-bom 依赖 -->
-            <!-- Sa-Token 权限认证, 在线文档：http://sa-token.dev33.cn/ -->
             <dependency>
                 <groupId>cn.dev33</groupId>
                 <artifactId>sa-token-bom</artifactId>
@@ -166,8 +164,8 @@
 
             <!-- common 的依赖配置-->
             <dependency>
-                <groupId>org.dromara</groupId>
-                <artifactId>ruoyi-common-bom</artifactId>
+                <groupId>org.base</groupId>
+                <artifactId>common-bom</artifactId>
                 <version>${revision}</version>
                 <type>pom</type>
                 <scope>import</scope>
@@ -419,50 +417,50 @@
 
             <!-- 系统模块 -->
             <dependency>
-                <groupId>org.dromara</groupId>
-                <artifactId>ruoyi-system</artifactId>
+                <groupId>org.base</groupId>
+                <artifactId>system</artifactId>
                 <version>${revision}</version>
             </dependency>
 
             <!-- 调度任务模块 -->
             <dependency>
-                <groupId>org.dromara</groupId>
-                <artifactId>ruoyi-job</artifactId>
+                <groupId>org.base</groupId>
+                <artifactId>job</artifactId>
                 <version>${revision}</version>
             </dependency>
 
             <!-- AI业务模块 -->
             <dependency>
-                <groupId>org.dromara</groupId>
-                <artifactId>ruoyi-ai</artifactId>
+                <groupId>org.base</groupId>
+                <artifactId>ai</artifactId>
                 <version>${revision}</version>
             </dependency>
 
             <!-- 代码生成模块 -->
             <dependency>
-                <groupId>org.dromara</groupId>
-                <artifactId>ruoyi-gen</artifactId>
+                <groupId>org.base</groupId>
+                <artifactId>gen</artifactId>
                 <version>${revision}</version>
             </dependency>
 
             <!-- demo模块 -->
             <dependency>
-                <groupId>org.dromara</groupId>
-                <artifactId>ruoyi-demo</artifactId>
+                <groupId>org.base</groupId>
+                <artifactId>demo</artifactId>
                 <version>${revision}</version>
             </dependency>
 
             <!--  工作流模块  -->
             <dependency>
-                <groupId>org.dromara</groupId>
-                <artifactId>ruoyi-workflow</artifactId>
+                <groupId>org.base</groupId>
+                <artifactId>workflow</artifactId>
                 <version>${revision}</version>
             </dependency>
 
             <!--  api模块  -->
             <dependency>
-                <groupId>org.dromara</groupId>
-                <artifactId>ruoyi-api</artifactId>
+                <groupId>org.base</groupId>
+                <artifactId>base-api</artifactId>
                 <version>${revision}</version>
             </dependency>
 
@@ -471,15 +469,15 @@
 
     <modules>
         <!-- web服务入口 -->
-        <module>ruoyi-admin</module>
+        <module>base-admin</module>
         <!-- common 通用模块 -->
-        <module>ruoyi-common</module>
+        <module>base-common</module>
         <!-- 扩展模块 -->
-        <module>ruoyi-extend</module>
+        <module>base-extend</module>
         <!-- 业务模块 -->
-        <module>ruoyi-modules</module>
+        <module>base-modules</module>
         <!-- api模块 -->
-        <module>ruoyi-api</module>
+        <module>base-api</module>
     </modules>
     <packaging>pom</packaging>
 
