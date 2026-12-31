@@ -96,9 +96,9 @@ services:
     privileged: true
     network_mode: "host"
 
-  ruoyi-server1:
-    image: ruoyi/ruoyi-server:6.1.0
-    container_name: ruoyi-server1
+  base-admin1:
+    image: org.base/base-admin:6.1.0
+    container_name: base-admin1
     environment:
       # 时区上海
       TZ: Asia/Shanghai
@@ -107,15 +107,15 @@ services:
       SNAIL_AI_PORT: 38080
     volumes:
       # 配置文件
-      - /docker/server1/logs/:/ruoyi/server/logs/
+      - /docker/server1/logs/:/base/server/logs/
       # skywalking 探针
-#      - /docker/skywalking/agent/:/ruoyi/skywalking/agent
+#      - /docker/skywalking/agent/:/base/skywalking/agent
     privileged: true
     network_mode: "host"
 
-  ruoyi-server2:
-    image: ruoyi/ruoyi-server:6.1.0
-    container_name: ruoyi-server2
+  base-admin2:
+    image: org.base/base-admin:6.1.0
+    container_name: base-admin2
     environment:
       # 时区上海
       TZ: Asia/Shanghai
@@ -124,27 +124,27 @@ services:
       SNAIL_AI_PORT: 38081
     volumes:
       # 配置文件
-      - /docker/server2/logs/:/ruoyi/server/logs/
+      - /docker/server2/logs/:/base/server/logs/
       # skywalking 探针
-#      - /docker/skywalking/agent/:/ruoyi/skywalking/agent
+#      - /docker/skywalking/agent/:/base/skywalking/agent
     privileged: true
     network_mode: "host"
 
-  ruoyi-monitor-admin:
-    image: ruoyi/ruoyi-monitor-admin:6.1.0
-    container_name: ruoyi-monitor-admin
+  base-monitor-admin:
+    image: org.base/monitor-admin:6.1.0
+    container_name: base-monitor-admin
     environment:
       # 时区上海
       TZ: Asia/Shanghai
     volumes:
       # 配置文件
-      - /docker/monitor/logs/:/ruoyi/monitor/logs
+      - /docker/monitor/logs/:/base/monitor/logs
     privileged: true
     network_mode: "host"
 
-  ruoyi-snailjob-server:
-    image: ruoyi/ruoyi-snailjob-server:6.1.0
-    container_name: ruoyi-snailjob-server
+  base-snailjob-server:
+    image: org.base/snailjob-server:6.1.0
+    container_name: base-snailjob-server
     environment:
       # 时区上海
       TZ: Asia/Shanghai
@@ -152,13 +152,13 @@ services:
       - "8800:8800"
       - "17888:17888"
     volumes:
-      - /docker/snailjob/logs/:/ruoyi/snailjob/logs
+      - /docker/snailjob/logs/:/base/snailjob/logs
     privileged: true
     network_mode: "host"
 
-  ruoyi-snailai-server:
-    image: ruoyi/ruoyi-snailai-server:6.1.0
-    container_name: ruoyi-snailai-server
+  base-snailai-server:
+    image: org.base/snailai-server:6.1.0
+    container_name: base-snailai-server
     environment:
       # 时区上海
       TZ: Asia/Shanghai
@@ -171,6 +171,6 @@ services:
       - "8900:8900"
       - "18888:18888"
     volumes:
-      - /docker/snailai/logs/:/ruoyi/snailai/logs
+      - /docker/snailai/logs/:/base/snailai/logs
     privileged: true
     network_mode: "host"

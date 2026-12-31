@@ -5,16 +5,16 @@ FROM bellsoft/liberica-openjdk-rocky:21.0.13-cds
 
 LABEL maintainer="ZH"
 
-RUN mkdir -p /ruoyi/snailai/logs
+RUN mkdir -p /base/snailai/logs
 
-WORKDIR /ruoyi/snailai
+WORKDIR /base/snailai
 
 ENV LANG=C.UTF-8 LC_ALL=C.UTF-8 JAVA_OPTS=""
 
 EXPOSE 8900
 EXPOSE 18888
 
-ADD ./target/ruoyi-snailai-server.jar ./app.jar
+ADD ./target/snailai-server.jar ./app.jar
 
 SHELL ["/bin/bash", "-c"]
 

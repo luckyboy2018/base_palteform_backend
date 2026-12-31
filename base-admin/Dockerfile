@@ -5,11 +5,11 @@ FROM bellsoft/liberica-openjdk-rocky:21.0.13-cds
 
 LABEL maintainer="ZH"
 
-RUN mkdir -p /ruoyi/server/logs \
-    /ruoyi/server/temp \
-    /ruoyi/skywalking/agent
+RUN mkdir -p /base/server/logs \
+    /base/server/temp \
+    /base/skywalking/agent
 
-WORKDIR /ruoyi/server
+WORKDIR /base/server
 
 ENV SERVER_PORT=8080 SNAIL_JOB_PORT=28080 SNAIL_AI_PORT=38080 LANG=C.UTF-8 LC_ALL=C.UTF-8 JAVA_OPTS=""
 
@@ -18,7 +18,7 @@ EXPOSE ${SERVER_PORT}
 EXPOSE ${SNAIL_JOB_PORT}
 EXPOSE ${SNAIL_AI_PORT}
 
-ADD ./target/ruoyi-admin.jar ./app.jar
+ADD ./target/base-admin.jar ./app.jar
 
 SHELL ["/bin/bash", "-c"]
 
@@ -26,7 +26,7 @@ ENTRYPOINT java -Djava.security.egd=file:/dev/./urandom -Dserver.port=${SERVER_P
            -Dsnail-job.port=${SNAIL_JOB_PORT} \
            -Dsnail-ai.port=${SNAIL_AI_PORT} \
            # 应用名称 如果想区分集群节点监控 改成不同的名称即可
-           #-Dskywalking.agent.service_name=ruoyi-server \
-           #-javaagent:/ruoyi/skywalking/agent/skywalking-agent.jar \
+           #-Dskywalking.agent.service_name=base-server \
+           #-javaagent:/base/skywalking/agent/skywalking-agent.jar \
            -XX:+HeapDumpOnOutOfMemoryError -XX:+UseZGC ${JAVA_OPTS} \
            -jar app.jar
